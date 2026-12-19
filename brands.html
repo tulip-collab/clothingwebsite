@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brands – Clothline</title>
+  <meta name="description" content="Search and filter clothing brands by category, country and price level.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">cloth<span>line</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <nav>
+        <ul id="navList">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="brands.html" class="active">Brands</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <div class="container">
+        <h1>Clothing Brands</h1>
+        <p>Search by name, then filter by category, country and price level.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="Search brands, styles…" aria-label="Search brands">
+        <select id="category" aria-label="Category"><option value="">All categories</option></select>
+        <select id="origin" aria-label="Country">
+          <option value="">All countries</option>
+          <option value="Pakistan">Pakistan</option>
+          <option value="International">International</option>
+        </select>
+        <select id="tier" aria-label="Price level">
+          <option value="">All price levels</option>
+          <option>Budget</option><option>Mid-range</option><option>Premium</option><option>Luxury</option>
+        </select>
+        <label style="display:flex;align-items:center;gap:6px;"><input type="checkbox" id="savedOnly"> Saved only</label>
+      </div>
+
+      <div class="note">Price levels are a rough guide and vary by product, sale and country. "Visit site" opens a web search for the brand's official website.</div>
+
+      <p class="result-info" id="resultInfo"></p>
+      <div class="grid grid-3" id="brandGrid"></div>
+      <div class="empty" id="empty"><h3>No brands found</h3><p>Try a different search or clear the filters.</p></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Clothline · <a href="index.html">Home</a> · <a href="about.html">About</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

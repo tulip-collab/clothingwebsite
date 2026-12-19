@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About – Clothline</title>
+  <meta name="description" content="About Clothline and how to suggest a brand.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">cloth<span>line</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <nav>
+        <ul id="navList">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="brands.html">Brands</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <div class="container">
+        <h1>About Clothline</h1>
+        <p>A simple directory to help you discover clothing brands.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container two-col">
+        <div>
+          <h2 style="margin-bottom:12px">What is Clothline?</h2>
+          <p style="color:var(--muted);margin-bottom:22px">Clothline collects popular Pakistani and international clothing brands in one searchable list, so you can compare styles and price levels before you shop. We are an information directory only and do not sell clothes or run the brands listed.</p>
+          <h2 style="margin-bottom:12px">Price levels explained</h2>
+          <ul class="tiers">
+            <li><b>Budget</b> – affordable everyday pieces.</li>
+            <li><b>Mid-range</b> – good quality at a moderate price, often with seasonal collections.</li>
+            <li><b>Premium</b> – designer or higher-end labels.</li>
+            <li><b>Luxury</b> – top fashion houses with high price points.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Suggest a brand</h3>
+          <p>Is your favourite brand missing? Tell us and we will add it.</p>
+          <form id="contactForm">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Brand name and what it is known for</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <br><br>
+            <button type="submit" class="btn btn-dark">Send suggestion</button>
+            <p class="form-msg" id="formMsg">Your email app should open now. Just press send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Clothline · <a href="brands.html">Browse brands</a> · <a href="index.html">Home</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

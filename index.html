@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clothline – Discover Clothing Brands</title>
+  <meta name="description" content="Browse and compare Pakistani and international clothing brands.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">cloth<span>line</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <nav>
+        <ul id="navList">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="brands.html">Brands</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="container">
+        <div>
+          <span class="eyebrow">Pakistani + international brands</span>
+          <h1>Find the clothing brand that <em>fits you</em>.</h1>
+          <p>Explore local and global labels by style, price level and country. Search, filter and save your favourites in one place.</p>
+          <a href="brands.html" class="btn btn-primary">Explore Brands</a>
+          <a href="about.html" class="btn btn-ghost">How it works</a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div>👗</div><div>👕</div><div>🧥</div><div>👟</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="container grid grid-4">
+        <div class="stat"><b id="brandCount">32</b><span>Brands</span></div>
+        <div class="stat"><b id="pkCount">15</b><span>Pakistani</span></div>
+        <div class="stat"><b id="worldCount">17</b><span>International</span></div>
+        <div class="stat"><b id="catCount">9</b><span>Categories</span></div>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="section-title">
+          <h2>Shop by category</h2>
+          <p>Pick a style to see matching brands.</p>
+        </div>
+        <div class="grid grid-4" id="catGrid"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-title">
+          <h2>Why Clothline?</h2>
+          <p>A simple directory to start your search.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card feature"><div class="icon">🔎</div><h3>Search and filter</h3><p>Filter by category, country and price level to narrow things down fast.</p></div>
+          <div class="card feature"><div class="icon">💰</div><h3>Price levels</h3><p>Every brand is tagged Budget, Mid-range, Premium or Luxury as a rough guide.</p></div>
+          <div class="card feature"><div class="icon">♡</div><h3>Save favourites</h3><p>Heart the brands you like. Your list is kept in your browser.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Clothline · <a href="brands.html">Browse brands</a> · <a href="about.html">About</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
